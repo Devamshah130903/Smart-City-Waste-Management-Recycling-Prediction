@@ -14,15 +14,6 @@ Combining Machine Learning (XGBoost), Prophet forecasting, Geospatial visualizat
 ✅ Geospatial Mapping using Folium
 ✅ CSV Download Support
 
-📂 Project Structure
-├── app.py                       # Streamlit Dashboard
-├── datasets/                    # Raw data files
-│   └── USA_dataset.csv
-├── models/                      # Trained ML models
-│   ├── xgb_total.pkl
-│   ├── xgb_share.pkl
-├── main.ipynb                   # Model training notebook
-├── requirements.txt             # Required libraries
 🧠 Technologies Used
 
 Python
